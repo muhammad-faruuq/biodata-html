@@ -6,19 +6,44 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Belajar Attributes</title>
+    <style>
+      /* ini komentar, gunakan ctrl+ / */
+      /* ini di tandai dengan tanda #[nama_id] */
+      #box1 {
+        background-color: aqua;
+        width: 400px;
+        padding: 20px;
+      }
+      #box2 {
+        color: indigo;
+      }
+      #box3 {
+        font-size: 20px;
+      }
+      #box4 {
+        color: rgb(43, 250, 43);
+        text-align: center;
+      }
+      .box5 p {
+        color: rgb(43, 250, 43);
+      }
+    </style>
   </head>
   <body>
+      
+    </div>
     <!-- div = mengelompokan banyak tag -->
     <!-- style = menyisipkan syntax css ke tag -->
     <!-- disebut juga sebagai `inline-css` -->
-    <div style="background-color: aqua; width: 400px; padding: 20px">
+    <div id="box1">
       <!-- value warna di css punya 3 metode: -->
       <!-- 1. color name (english): aqua -->
       <!-- 2. hex (heksadesimal): #8c03ccee -->
       <!-- 3. rgb (red, green, blue): rgb(214, 28, 28) -->
-      <h1 style="color: indigo">Belajar Attribute</h1>
+      <h1 id="box2">Belajar Attribute</h1>
+      <h3 id="box2">Haloo</h3>
       <!-- `lorem` = teks random tanpa makna -->
-      <p style="font-size: 20px">
+      <p id="box3">
         Lorem ipsum dolor sit amet consectetur adipisicing elit.
         <b style="font-size: 25px">Porro</b> dolores animi quae maxime error
         pariatur quisquam similique!
@@ -30,15 +55,15 @@
     <br />
     <!-- padding: jarak elemen dari dalam -->
     <!-- margin: jarak elemen dari luar -->
-    <div
+    <div class="box5"
       style="
-        background-color: tomato;
+        background-color: black;
         width: 200px;
         padding: 20px;
         margin: 30px;
       "
     >
-      <h1 style="color: maroon; text-align: center">Kotak Baru</h1>
+      <h1 id="box4">Kotak Baru</h1>
       <p>Ini div bawah</p>
       <!-- attribute target="_blank" untuk membuka link ke tab baru -->
       <a href="https://google.com" target="_blank">Klik Google ke Tab Baru</a>

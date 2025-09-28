@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="Light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML 5 from</title>
+    <link
+  rel="stylesheet"
+  href="https://cdn.jsdelivr.net/npm/@picocss/pico@2/css/pico.min.css"
+  />
+</head>
+<body>
+    <main class="container">
+        <h1>HTML 5 from</h1>
+        <hr />
+        <from>
+            <div>
+                <!---tips shortcout: input [type-nya]-->
+                <label for="inputName">Nama Lengkap</label>
+                <input type="text" name="Nama" id="inputName" />
+            </div>
+            <div>
+                <label for="inputAge">Umur</label>
+                <input type="number" name="Umur" id="inputAge" />
+            </div>
+            <div>
+                <label for="inputBio">Biografi</label>
+                <textarea name="bio" id="inputBio"></textarea>
+            </div>
+            <div>
+                <P>Jenis Kelamin</P>
+                <input type="radio" name="Jenis_Kelamin" id="inputLanang"
+                <label for="inputLanang">Laki-Laki</label>
+                <input type="radio" name="Jenis_Kelamin" id="inputWedok"
+                <label for="inputWedok">Perempuan</label>
+                <br /><br />
+            </div>
+             <div>
+                <P>Hobi/Minat</P>
+                <input type="checkbox" name="Hobi" id="inputMancing"
+                <label for="inputMancing">Mancing</label>
+                <input type="checkbox" name="Hobi" id="inputTuru"
+                <label for="inputTuru">Turu</label>
+                <input type="checkbox" name="Hobi" id="inputfutsall"
+                <label for="inputfutsall">Futsall</label>
+                <input type="checkbox" name="Hobi" id="inputAnime"
+                <label for="inputAnime">Anime</label>
+                <br /><br />
+            </div>
+            <div>
+                <label for="inputasal">AsalDaerah</label>
+                <!--tips sohrtcut: select>option*4-->
+                <select name="asal_daerah" id="inputasal">
+                    <option value="JKT">Jakarta</option>
+                    <option value="YOG">Yogyakarta</option>
+                    <option value="PWR">Purworejo</option>
+                    <option value="BKS">Bekasi</option>
+                </select>
+            </div>
+            <div>
+                <label for="input photo">up load foto</label>
+                <input type="file" name="foto" id="inputphoto" />
+            </div>
+            <div>
+                <label for="inputpass">password</label>
+                <input type="password" name="password" id="inputpass"
+            </div>
+            <!-- action buttons-->
+            <!-- tips shortcut: button: [type-nya]-->
+             <div class="grid">
+                <button type="reset">Batalkan</button>
+                <button type="submit">Kirim</button>
+             </div>
+        </from>
+    </main>
+</body>
+</html>
